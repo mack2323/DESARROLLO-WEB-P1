@@ -1,0 +1,55 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: Verdana, sans-serif;
+  background-color: #fafafa;
+}
+#cabecera {
+  background-color: #0066cc;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+.contenedor-principal {
+  display: flex;
+  flex: 1;
+}
+#menu {
+  width: 15%;
+  background: #ccc;
+  padding: 10px;
+  box-sizing: border-box;
+}
+#menu a {
+  display: block;
+  padding: 10px;
+  background-color: #eeeeee;
+  color: #333;
+  text-decoration: none;
+  border-radius: 4px;
+}
+#contenido {
+  width: 60%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+#barra-lateral {
+  width: 25%;
+  background-color: #ff9933;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+}
+#pie {
+  background-color: #dddddd;
+  text-align: center;
+  padding: 8px;
+  font-size: 12px;
+  color: #777;
+  border-top: 1px solid #ccc;
+}
